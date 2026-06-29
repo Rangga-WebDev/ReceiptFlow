@@ -1,0 +1,41 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ===== Virtual Environments =====
+.venv/
+venv/
+env/
+
+# ===== Environment & Secrets =====
+.env
+credentials/
+
+# ===== Generated Data =====
+data/raw/
+data/processed/
+data/database/
+data/exports/*.csv
+
+# ===== Logs =====
+logs/
+*.log
+
+# ===== Testing & Coverage =====
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===== Notebooks =====
+.ipynb_checkpoints/
+
+# ===== IDE / OS =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
